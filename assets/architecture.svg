@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="370" viewBox="0 0 860 370" role="img" aria-labelledby="title desc"><title id="title">The scan order changes the final readout</title><desc id="desc">A real MNIST digit is reshaped into rows or pixels. Two independent LSTM pairs emit different outputs.</desc>
+<rect x="0" y="0" width="860" height="370" rx="0" fill="#fafaf6" stroke="none"/>
+<path d="M26,68 L834,68" fill="none" stroke="#c6d4d2" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="26" y="45" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="650" fill="#172d35" text-anchor="start">The scan order changes the final readout</text>
+<text x="28" y="102" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#08685f" text-anchor="start">28 × 28 PIXELS</text>
+<rect x="28" y="119" width="140" height="140" rx="4" fill="#162f36" stroke="none"/>
+<rect x="58" y="154" width="5" height="5" rx="0" fill="#5c706c" stroke="none"/>
+<rect x="63" y="154" width="5" height="5" rx="0" fill="#b1bdae" stroke="none"/>
+<rect x="68" y="154" width="5" height="5" rx="0" fill="#9ba99d" stroke="none"/>
+<rect x="73" y="154" width="5" height="5" rx="0" fill="#95a398" stroke="none"/>
+<rect x="78" y="154" width="5" height="5" rx="0" fill="#485d5d" stroke="none"/>
+<rect x="83" y="154" width="5" height="5" rx="0" fill="#344b4d" stroke="none"/>
+<rect x="58" y="159" width="5" height="5" rx="0" fill="#d0dac6" stroke="none"/>
+<rect x="63" y="159" width="5" height="5" rx="0" fill="#ebf2da" stroke="none"/>
+<rect x="68" y="159" width="5" height="5" rx="0" fill="#ebf2da" stroke="none"/>
+<rect x="73" y="159" width="5" height="5" rx="0" fill="#ebf2da" stroke="none"/>
+<rect x="78" y="159" width="5" height="5" rx="0" fill="#ebf2da" stroke="none"/>
+<rect x="83" y="159" width="5" height="5" rx="0" fill="#e0e8d2" stroke="none"/>
+<rect x="88" y="159" width="5" height="5" rx="0" fill="#bcc7b6" stroke="none"/>
+<rect x="93" y="159" width="5" height="5" rx="0" fill="#bcc7b6" stroke="none"/>
+<rect x="98" y="159" width="5" height="5" rx="0" fill="#bcc7b6" stroke="none"/>
+<rect x="103" y="159" width="5" height="5" rx="0" fill="#bcc7b6" stroke="none"/>
+<rect x="108" y="159" width="5" height="5" rx="0" fill="#bcc7b6" stroke="none"/>
+<rect x="113" y="159" width="5" height="5" rx="0" fill="#bcc7b6" stroke="none"/>
+<rect x="118" y="159" width="5" height="5" rx="0" fill="#bcc7b6" stroke="none"/>
+<rect x="123" y="159" width="5" height="5" rx="0" fill="#bcc7b6" stroke="none"/>
+<rect x="128" y="159" width="5" height="5" rx="0" fill="#a5b2a4" stroke="none"/>
+<rect x="133" y="159" width="5" height="5" rx="0" fill="#425758" stroke="none"/>
+<rect x="58" y="164" width="5" height="5" rx="0" fill="#4e6261" stroke="none"/>
+<rect x="63" y="164" width="5" height="5" rx="0" fill="#768780" stroke="none"/>
+<rect x="68" y="164" width="5" height="5" rx="0" fill="#526665" stroke="none"/>
+<rect x="73" y="164" width="5" height="5" rx="0" fill="#768780" stroke="none"/>
+<rect x="78" y="164" width="5" height="5" rx="0" fill="#9fac9f" stroke="none"/>
+<rect x="83" y="164" width="5" height="5" rx="0" fill="#d5ddc9" stroke="none"/>
+<rect x="88" y="164" width="5" height="5" rx="0" fill="#ebf2da" stroke="none"/>
+<rect x="93" y="164" width="5" height="5" rx="0" fill="#d3dcc8" stroke="none"/>
+<rect x="98" y="164" width="5" height="5" rx="0" fill="#ebf2da" stroke="none"/>
+<rect x="103" y="164" width="5" height="5" rx="0" fill="#ebf2da" stroke="none"/>
+<rect x="108" y="164" width="5" height="5" rx="0" fill="#ebf2da" stroke="none"/>
+<rect x="113" y="164" width="5" height="5" rx="0" fill="#e8efd8" stroke="none"/>
+<rect x="118" y="164" width="5" height="5" rx="0" fill="#d6dfca" stroke="none"/>
+<rect x="123" y="164" width="5" height="5" rx="0" fill="#ebf2da" stroke="none"/>
+<rect x="128" y="164" width="5" height="5" rx="0" fill="#ebf2da" stroke="none"/>
+<rect x="133" y="164" width="5" height="5" rx="0" fill="#8b9b91" stroke="none"/>
+<rect x="83" y="169" width="5" height="5" rx="0" fill="#243c41" stroke="none"/>
+<rect x="88" y="169" width="5" height="5" rx="0" fill="#4d6261" stroke="none"/>
+<rect x="93" y="169" width="5" height="5" rx="0" fill="#223a3f" stroke="none"/>
+<rect x="98" y="169" width="5" height="5" rx="0" fill="#4e6261" stroke="none"/>
+<rect x="103" y="169" width="5" height="5" rx="0" fill="#4e6261" stroke="none"/>
+<rect x="108" y="169" width="5" height="5" rx="0" fill="#4e6261" stroke="none"/>
+<rect x="113" y="169" width="5" height="5" rx="0" fill="#485c5c" stroke="none"/>
+<rect x="118" y="169" width="5" height="5" rx="0" fill="#283f44" stroke="none"/>
+<rect x="123" y="169" width="5" height="5" rx="0" fill="#dce4cf" stroke="none"/>
+<rect x="128" y="169" width="5" height="5" rx="0" fill="#ebf2da" stroke="none"/>
+<rect x="133" y="169" width="5" height="5" rx="0" fill="#6f807b" stroke="none"/>
+<rect x="118" y="174" width="5" height="5" rx="0" fill="#5c6f6c" stroke="none"/>
+<rect x="123" y="174" width="5" height="5" rx="0" fill="#eaf1da" stroke="none"/>
+<rect x="128" y="174" width="5" height="5" rx="0" fill="#c5d0bd" stroke="none"/>
+<rect x="133" y="174" width="5" height="5" rx="0" fill="#253d42" stroke="none"/>
+<rect x="113" y="179" width="5" height="5" rx="0" fill="#284044" stroke="none"/>
+<rect x="118" y="179" width="5" height="5" rx="0" fill="#dae2cd" stroke="none"/>
+<rect x="123" y="179" width="5" height="5" rx="0" fill="#ecf3db" stroke="none"/>
+<rect x="128" y="179" width="5" height="5" rx="0" fill="#5c6f6c" stroke="none"/>
+<rect x="113" y="184" width="5" height="5" rx="0" fill="#829289" stroke="none"/>
+<rect x="118" y="184" width="5" height="5" rx="0" fill="#ebf2da" stroke="none"/>
+<rect x="123" y="184" width="5" height="5" rx="0" fill="#dee6d0" stroke="none"/>
+<rect x="128" y="184" width="5" height="5" rx="0" fill="#3b5152" stroke="none"/>
+<rect x="108" y="189" width="5" height="5" rx="0" fill="#485c5c" stroke="none"/>
+<rect x="113" y="189" width="5" height="5" rx="0" fill="#e7eed7" stroke="none"/>
+<rect x="118" y="189" width="5" height="5" rx="0" fill="#ebf2da" stroke="none"/>
+<rect x="123" y="189" width="5" height="5" rx="0" fill="#4a5f5e" stroke="none"/>
+<rect x="108" y="194" width="5" height="5" rx="0" fill="#86958c" stroke="none"/>
+<rect x="113" y="194" width="5" height="5" rx="0" fill="#ebf2da" stroke="none"/>
+<rect x="118" y="194" width="5" height="5" rx="0" fill="#b3bfaf" stroke="none"/>
+<rect x="123" y="194" width="5" height="5" rx="0" fill="#1a3339" stroke="none"/>
+<rect x="103" y="199" width="5" height="5" rx="0" fill="#1e363c" stroke="none"/>
+<rect x="108" y="199" width="5" height="5" rx="0" fill="#c2cdbb" stroke="none"/>
+<rect x="113" y="199" width="5" height="5" rx="0" fill="#e6eed6" stroke="none"/>
+<rect x="118" y="199" width="5" height="5" rx="0" fill="#475c5c" stroke="none"/>
+<rect x="103" y="204" width="5" height="5" rx="0" fill="#809088" stroke="none"/>
+<rect x="108" y="204" width="5" height="5" rx="0" fill="#ebf2da" stroke="none"/>
+<rect x="113" y="204" width="5" height="5" rx="0" fill="#afbbac" stroke="none"/>
+<rect x="98" y="209" width="5" height="5" rx="0" fill="#556967" stroke="none"/>
+<rect x="103" y="209" width="5" height="5" rx="0" fill="#e9f0d8" stroke="none"/>
+<rect x="108" y="209" width="5" height="5" rx="0" fill="#dfe7d1" stroke="none"/>
+<rect x="113" y="209" width="5" height="5" rx="0" fill="#465b5b" stroke="none"/>
+<rect x="93" y="214" width="5" height="5" rx="0" fill="#263e42" stroke="none"/>
+<rect x="98" y="214" width="5" height="5" rx="0" fill="#cfd9c5" stroke="none"/>
+<rect x="103" y="214" width="5" height="5" rx="0" fill="#ebf2da" stroke="none"/>
+<rect x="108" y="214" width="5" height="5" rx="0" fill="#a1afa1" stroke="none"/>
+<rect x="88" y="219" width="5" height="5" rx="0" fill="#193138" stroke="none"/>
+<rect x="93" y="219" width="5" height="5" rx="0" fill="#c0cbb9" stroke="none"/>
+<rect x="98" y="219" width="5" height="5" rx="0" fill="#ebf2da" stroke="none"/>
+<rect x="103" y="219" width="5" height="5" rx="0" fill="#ced7c4" stroke="none"/>
+<rect x="108" y="219" width="5" height="5" rx="0" fill="#334a4d" stroke="none"/>
+<rect x="88" y="224" width="5" height="5" rx="0" fill="#364c4f" stroke="none"/>
+<rect x="93" y="224" width="5" height="5" rx="0" fill="#ebf2da" stroke="none"/>
+<rect x="98" y="224" width="5" height="5" rx="0" fill="#ebf2da" stroke="none"/>
+<rect x="103" y="224" width="5" height="5" rx="0" fill="#576a68" stroke="none"/>
+<rect x="83" y="229" width="5" height="5" rx="0" fill="#30474a" stroke="none"/>
+<rect x="88" y="229" width="5" height="5" rx="0" fill="#d2dbc7" stroke="none"/>
+<rect x="93" y="229" width="5" height="5" rx="0" fill="#ebf2da" stroke="none"/>
+<rect x="98" y="229" width="5" height="5" rx="0" fill="#778780" stroke="none"/>
+<rect x="103" y="229" width="5" height="5" rx="0" fill="#173037" stroke="none"/>
+<rect x="83" y="234" width="5" height="5" rx="0" fill="#86958c" stroke="none"/>
+<rect x="88" y="234" width="5" height="5" rx="0" fill="#ebf2da" stroke="none"/>
+<rect x="93" y="234" width="5" height="5" rx="0" fill="#ebf2da" stroke="none"/>
+<rect x="98" y="234" width="5" height="5" rx="0" fill="#425758" stroke="none"/>
+<rect x="78" y="239" width="5" height="5" rx="0" fill="#495e5d" stroke="none"/>
+<rect x="83" y="239" width="5" height="5" rx="0" fill="#e1e9d3" stroke="none"/>
+<rect x="88" y="239" width="5" height="5" rx="0" fill="#ebf2da" stroke="none"/>
+<rect x="93" y="239" width="5" height="5" rx="0" fill="#ebf2da" stroke="none"/>
+<rect x="98" y="239" width="5" height="5" rx="0" fill="#425758" stroke="none"/>
+<rect x="78" y="244" width="5" height="5" rx="0" fill="#7c8c84" stroke="none"/>
+<rect x="83" y="244" width="5" height="5" rx="0" fill="#ebf2da" stroke="none"/>
+<rect x="88" y="244" width="5" height="5" rx="0" fill="#ebf2da" stroke="none"/>
+<rect x="93" y="244" width="5" height="5" rx="0" fill="#ced7c4" stroke="none"/>
+<rect x="98" y="244" width="5" height="5" rx="0" fill="#384e50" stroke="none"/>
+<rect x="78" y="249" width="5" height="5" rx="0" fill="#7c8c84" stroke="none"/>
+<rect x="83" y="249" width="5" height="5" rx="0" fill="#ebf2da" stroke="none"/>
+<rect x="88" y="249" width="5" height="5" rx="0" fill="#c4cebc" stroke="none"/>
+<rect x="93" y="249" width="5" height="5" rx="0" fill="#253d42" stroke="none"/>
+<text x="28" y="284" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#46616a" text-anchor="start">MNIST test image</text>
+<text x="204" y="102" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#08685f" text-anchor="start">RESHAPE</text>
+<rect x="204" y="134" width="130" height="45" rx="7" fill="#e1ebf7" stroke="none"/>
+<text x="269.0" y="161.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#28558a" text-anchor="middle">28 × 28</text>
+<rect x="204" y="209" width="130" height="45" rx="7" fill="#e1ebf7" stroke="none"/>
+<text x="269.0" y="236.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#28558a" text-anchor="middle">784 × 1</text>
+<text x="269" y="197" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="500" fill="#46616a" text-anchor="middle">or</text>
+<text x="205" y="282" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#46616a" text-anchor="start">steps × width</text>
+<polyline points="171.00,190.00 198.00,190.00" fill="none" stroke="#08685f" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polygon points="198.00,190.00 190.00,186.00 190.00,194.00" fill="#08685f"/>
+<polyline points="335.00,156.00 361.00,156.00 361.00,191.00 390.00,191.00" fill="none" stroke="#08685f" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polygon points="390.00,191.00 382.00,187.00 382.00,195.00" fill="#08685f"/>
+<polyline points="335.00,230.00 361.00,230.00 361.00,191.00" fill="none" stroke="#08685f" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="390.00,191.00 390.00,136.00 407.00,136.00" fill="none" stroke="#08685f" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polygon points="407.00,136.00 399.00,132.00 399.00,140.00" fill="#08685f"/>
+<polyline points="390.00,191.00 390.00,241.00 407.00,241.00" fill="none" stroke="#08685f" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polygon points="407.00,241.00 399.00,237.00 399.00,245.00" fill="#08685f"/>
+<rect x="409" y="104" width="224" height="65" rx="7" fill="#dceee6" stroke="none"/>
+<text x="521.0" y="135.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#08685f" text-anchor="middle">Reconstruct</text>
+<text x="521.0" y="155.5" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#46616a" text-anchor="middle">LSTM pair · all steps</text>
+<rect x="409" y="207" width="224" height="65" rx="7" fill="#fae7d9" stroke="none"/>
+<text x="521.0" y="238.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#a84025" text-anchor="middle">Recognize</text>
+<text x="521.0" y="258.5" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#46616a" text-anchor="middle">separate LSTM pair</text>
+<polyline points="634.00,137.00 660.00,137.00" fill="none" stroke="#08685f" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polygon points="660.00,137.00 652.00,133.00 652.00,141.00" fill="#08685f"/>
+<polyline points="634.00,240.00 660.00,240.00" fill="none" stroke="#a84025" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polygon points="660.00,240.00 652.00,236.00 652.00,244.00" fill="#a84025"/>
+<text x="672" y="132" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#08685f" text-anchor="start">Pixel estimates</text>
+<text x="672" y="157" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#46616a" text-anchor="start">Reshape to image</text>
+<text x="672" y="236" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#a84025" text-anchor="start">Final step only</text>
+<text x="672" y="262" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#46616a" text-anchor="start">MLP → ten logits</text>
+<path d="M28,309 L830,309" fill="none" stroke="#c6d4d2" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="28" y="341" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#172d35" text-anchor="start">One pixel per step leaves the classifier a single scalar after a 784-step scan.</text>
+</svg>

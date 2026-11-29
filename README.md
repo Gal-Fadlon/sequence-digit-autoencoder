@@ -1,23 +1,33 @@
-# Reading digits one row at a time
+# Reading a handwritten digit one row at a time
 
-How much of a handwritten digit can a recurrent model remember after the last pixel? This PyTorch experiment asks the same model family to reconstruct a digit and identify it. Changing the input from 28 rows to 784 individual pixels preserves the image content while increasing the distance over which the model must remember earlier strokes.
+Take one MNIST image, reveal it in scan order, and ask a recurrent model to do two things. It must reproduce all 784 grayscale intensities and predict the digit's identity after the last step. Repeat the experiment with one pixel per step. The underlying image stays identical, but the length of the sequence grows from 28 to 784 and the width of each observation shrinks from 28 to one.
 
-![Loss and accuracy over ten epochs for the row-wise recurrent model](assets/training-curves.png)
+![Row-wise and pixel-wise reshaping, two independently parameterized LSTM branches, and the different readouts for reconstruction and recognition](assets/architecture.svg)
 
-## Experiment
+## What each branch has to remember
 
-Each grayscale MNIST image is scaled to [−1, 1]. Two independent encoder–decoder LSTM branches read the same sequence. The first predicts the original intensities at every step. The second passes its final decoder output through a two-layer classifier. Adam optimizes an equal-weight sum of pixel mean squared error and ten-class cross entropy.
+The PyTorch model reshapes a batch into **batch × time × width**. Two independent encoder–decoder pairs receive that sequence. In each pair an 8-unit LSTM emits a hidden vector **at every step**. A second LSTM consumes that vector sequence and emits one width-sized vector per step.
 
-| Input layout | Sequence length | Reported digit accuracy |
-| --- | ---: | ---: |
-| 28 values per row | 28 | ≈98% |
-| One pixel per step | 784 | ≈10–15% |
+The reconstruction branch reshapes all decoder outputs back into an image and compares each normalized pixel with its target. The recognition branch keeps only the **final** decoder output. A width → width → 10 head with ReLU produces the class logits. Training uses Adam at 0.01 with clipped gradients, and averages pixel MSE and class cross entropy. [Model](src/model.py) · [Training and evaluation](src/train.py)
 
-The pixel-wise run could still reproduce recognizable strokes while its classification accuracy stayed near chance. Two things change in this comparison. The sequence becomes longer, and the classifier receives a one-dimensional final decoder output instead of 28 features. The experiment does not isolate their individual effects.
+## Two readouts, different outcomes
+
+| Scan order | Steps × values per step | Inputs to the final classification head | Historical test accuracy |
+| --- | ---: | ---: | ---: |
+| One row at a time | 28 × 28 | 28 | ≈98% |
+| One pixel at a time | 784 × 1 | 1 | ≈10–15% |
+
+![Original and reconstructed sevens and twos from the pixel-wise experiment](assets/pixel-reconstructions.png)
+
+The examples show why reconstruction quality alone is a poor proxy for recognition. The decoder can draw a recognizable seven or two by emitting intensities throughout the scan. Classification gets a single scalar after 784 steps. Sequence length and classifier input width change together, so the accuracy drop cannot be attributed to memory length alone.
+
+![Ten-epoch learning curves for reconstruction and classification in the row-wise configuration](assets/training-curves.png)
+
+The approximate accuracies and figures come from the original training runs. The commands below run both layouts with the same epoch budget and report official-test accuracy and per-pixel MSE after each epoch.
 
 ## Run the comparison
 
-Use Python 3.11. The first run downloads MNIST. Each epoch prints test accuracy and mean squared error per normalized pixel. The table and figure are from the original experiments.
+Use Python 3.11. The first run downloads MNIST through torchvision.
 
 ```bash
 python -m venv .venv
